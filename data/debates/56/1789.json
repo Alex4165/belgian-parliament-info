@@ -541,10 +541,11 @@
      "151/02.09",
      "151/02.16",
      "151/02.05",
-     "151/02.10"
+     "151/02.10",
+     "151/02.08"
     ],
     "quote": "le vrai danger pour une personne en incapacité de travail de longue durée, ce n'est pas qu'on la recontacte, c'est qu'on l'oublie!",
-    "quote_ref": "151/02.09"
+    "quote_ref": "151/02.08"
    },
    {
     "point": "Terugkeer naar (aangepast, ander of minder) werk kan helpen bij het herstel en geeft mensen sociaal contact en waardering.",
@@ -573,10 +574,11 @@
      "151/02.16",
      "151/02.09",
      "151/02.33",
-     "151/02.22"
+     "151/02.22",
+     "151/02.08"
     ],
     "quote": "lutter contre la fraude, ce n'est pas soupçonner les malades, c'est les protéger.",
-    "quote_ref": "151/02.09"
+    "quote_ref": "151/02.08"
    },
    {
     "point": "De hogere premie van 3.000 euro en de vroegere toegang tot het Terug-naar-werkfonds maken het voor werkgevers aantrekkelijker om langdurig zieken (opnieuw) aan te werven.",
@@ -613,10 +615,11 @@
      "151/02.10",
      "151/02.27",
      "151/02.33",
-     "151/02.16"
+     "151/02.16",
+     "151/02.08"
     ],
     "quote": "Ce texte ne vise pas le malade, il vise celui qui a les leviers pour l'aider à revenir.",
-    "quote_ref": "151/02.09"
+    "quote_ref": "151/02.08"
    },
    {
     "point": "De sociale zekerheid moet betaalbaar blijven. Volgens het Monitoringcomité kunnen de maatregelen het aantal mensen in invaliditeit sterk doen dalen en 2,6 miljard euro besparen.",
@@ -627,10 +630,11 @@
     "refs": [
      "151/02.02",
      "151/02.09",
-     "151/02.33"
+     "151/02.33",
+     "151/02.08"
     ],
     "quote": "Notre sécurité sociale ne restera solidaire que si elle reste juste et finançable.",
-    "quote_ref": "151/02.09"
+    "quote_ref": "151/02.08"
    }
   ],
   "arguments_against": [
@@ -676,10 +680,11 @@
     "refs": [
      "151/02.32",
      "151/02.22",
-     "151/02.17"
+     "151/02.17",
+     "151/02.28"
     ],
     "quote": "Laten we eerlijk zijn, als een arts het risico loopt een boete van 28.000 euro te krijgen, zal dat onvermijdelijk doorwegen op de medische beslissingen.",
-    "quote_ref": "151/02.32"
+    "quote_ref": "151/02.28"
    },
    {
     "point": "De ziekenfondsen zijn tegelijk rechter en partij en hadden in het verleden weinig resultaten. Toch krijgen ze extra geld, zonder duidelijke afspraken over resultaten. Deze partijen willen een onafhankelijke beoordeling.",
@@ -712,10 +717,11 @@
      "151/02.04",
      "151/02.07",
      "151/02.21",
-     "151/02.22"
+     "151/02.22",
+     "151/02.12"
     ],
     "quote": "Een bouwbedrijf kan dan nog zo hard zijn best doen en de beste leerling van alle bouwbedrijven zijn, toch zal het de bonus niet krijgen.",
-    "quote_ref": "151/02.16"
+    "quote_ref": "151/02.12"
    },
    {
     "point": "De solidariteitsbijdrage wordt uitgebreid voordat de bestaande regeling geëvalueerd is. Het advies van de sociale partners (NAR) wordt niet gevolgd. Het geld gaat ook niet naar de sociale zekerheid of naar preventie.",
@@ -736,13 +742,29 @@
    }
   ]
  },
- "checks": [],
+ "checks": [
+  "position Regering: unknown ref 151/02.33",
+  "position PS: unknown ref 151/02.35",
+  "position PVDA-PTB: unknown ref 151/02.32",
+  "position PVDA-PTB: unknown ref 151/02.36",
+  "arguments_for[2]: unknown ref 151/02.33",
+  "arguments_for[4]: unknown ref 151/02.33",
+  "arguments_for[5]: unknown ref 151/02.33",
+  "arguments_against[2]: unknown ref 151/02.32"
+ ],
  "meta": {
   "generator": "claude-cli",
   "prompt_version": "1",
   "generated_at": "2026-11-22T21:53:35+00:00"
  },
- "repairs": [],
+ "repairs": [
+  "arguments_against[2]: quote attributed to 151/02.32, corrected to 151/02.28 (repaired)",
+  "arguments_against[4]: quote attributed to 151/02.16, corrected to 151/02.12 (repaired)",
+  "arguments_for[0]: quote attributed to 151/02.09, corrected to 151/02.08 (repaired)",
+  "arguments_for[2]: quote attributed to 151/02.09, corrected to 151/02.08 (repaired)",
+  "arguments_for[4]: quote attributed to 151/02.09, corrected to 151/02.08 (repaired)",
+  "arguments_for[5]: quote attributed to 151/02.09, corrected to 151/02.08 (repaired)"
+ ],
  "notes": [
   "positions: missing party DéFI"
  ]
