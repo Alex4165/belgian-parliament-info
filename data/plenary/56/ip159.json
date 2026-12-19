@@ -11,9 +11,12 @@
  "items": [
   {
    "number": "01",
-   "section": null,
+   "section": {
+    "nl": "Mondelinge vragen",
+    "fr": "Questions orales"
+   },
    "title": {
-    "nl": "Agenda",
+    "nl": null,
     "fr": "Questions jointes de"
    },
    "subtitles": {
@@ -31,51 +34,10 @@
     ]
    },
    "docs": [],
-   "events": [
-    {
-     "type": "procedure",
-     "lang": "nl",
-     "text": "Overeenkomstig het advies van de Conferentie van voorzitters van 15 december 2026 hebt u een gewijzigde agenda voor de vergadering van vandaag ontvangen."
-    },
-    {
-     "type": "procedure",
-     "lang": "fr",
-     "text": "Conformément à l’avis de la Conférence des présidents du 15 décembre 2026, vous avez reçu un ordre du jour modifié pour la séance d'aujourd'hui."
-    },
-    {
-     "type": "procedure",
-     "lang": "nl",
-     "text": "Zijn er dienaangaande opmerkingen? (Nee)"
-    },
-    {
-     "type": "procedure",
-     "lang": "fr",
-     "text": "Y a-t-il une observation à ce sujet? (Non)"
-    },
-    {
-     "type": "procedure",
-     "lang": "nl",
-     "text": "Bijgevolg is de agenda aangenomen."
-    },
-    {
-     "type": "procedure",
-     "lang": "fr",
-     "text": "En conséquence, l'ordre du jour est adopté."
-    },
-    {
-     "type": "procedure",
-     "lang": "nl",
-     "text": "Ik heb een reeks vragen aan de premier gekregen die het ontslag van de regering betreffen. De premier heeft gezegd dat hij wellicht iets meer dan vijf minuten antwoordtijd nodig zal hebben. Dat betekent dat ik ook de repliektijd met de helft zal verlengen."
-    },
-    {
-     "type": "procedure",
-     "lang": "fr",
-     "text": "Chers collègues, le temps de parole sera donc de nonante secondes pour les répliques et de maximum sept minutes et demie pour l'intervention du premier ministre."
-    }
-   ]
+   "events": []
   },
   {
-   "number": "02",
+   "number": "01",
    "section": {
     "nl": "Mondelinge vragen",
     "fr": "Questions orales"
@@ -106,7 +68,7 @@
    "events": [
     {
      "type": "speech",
-     "id": "02.01",
+     "id": "01.01",
      "name": "Paul Magnette",
      "party": "PS",
      "role": null,
@@ -121,7 +83,7 @@
     },
     {
      "type": "speech",
-     "id": "02.02",
+     "id": "01.02",
      "name": "Barbara Pas",
      "party": "VB",
      "role": null,
@@ -134,7 +96,7 @@
     },
     {
      "type": "speech",
-     "id": "02.03",
+     "id": "01.03",
      "name": "Raoul Hedebouw",
      "party": "PVDA-PTB",
      "role": null,
@@ -152,7 +114,7 @@
     },
     {
      "type": "speech",
-     "id": "02.04",
+     "id": "01.04",
      "name": "Matti Vandemaele",
      "party": "Ecolo-Groen",
      "role": null,
@@ -166,7 +128,7 @@
     },
     {
      "type": "speech",
-     "id": "02.05",
+     "id": "01.05",
      "name": "Sarah Schlitz",
      "party": "Ecolo-Groen",
      "role": null,
@@ -181,7 +143,7 @@
     },
     {
      "type": "speech",
-     "id": "02.06",
+     "id": "01.06",
      "name": "François De Smet",
      "party": "DéFI",
      "role": null,
@@ -199,7 +161,7 @@
     },
     {
      "type": "speech",
-     "id": "02.07",
+     "id": "01.07",
      "name": "Jean-Marie Dedecker",
      "party": "Onafhankelijk",
      "role": null,
@@ -217,7 +179,7 @@
     },
     {
      "type": "speech",
-     "id": "02.08",
+     "id": "01.08",
      "name": "Alexia Bertrand",
      "party": "Anders.",
      "role": null,
@@ -236,7 +198,7 @@
     },
     {
      "type": "speech",
-     "id": "02.09",
+     "id": "01.09",
      "name": "Alexia Bertrand",
      "party": "Anders.",
      "role": null,
@@ -248,7 +210,7 @@
     },
     {
      "type": "speech",
-     "id": "02.10",
+     "id": "01.10",
      "name": "Kjell Vander Elst",
      "party": "Anders.",
      "role": null,
@@ -263,7 +225,7 @@
     },
     {
      "type": "speech",
-     "id": "02.11",
+     "id": "01.11",
      "name": "Bart De Wever",
      "party": null,
      "role": "government",
@@ -292,7 +254,7 @@
     },
     {
      "type": "speech",
-     "id": "02.12",
+     "id": "01.12",
      "name": "Paul Magnette",
      "party": "PS",
      "role": null,
@@ -306,7 +268,7 @@
     },
     {
      "type": "speech",
-     "id": "02.13",
+     "id": "01.13",
      "name": "Barbara Pas",
      "party": "VB",
      "role": null,
@@ -319,7 +281,7 @@
     },
     {
      "type": "speech",
-     "id": "02.14",
+     "id": "01.14",
      "name": "Raoul Hedebouw",
      "party": "PVDA-PTB",
      "role": null,
@@ -333,7 +295,7 @@
     },
     {
      "type": "speech",
-     "id": "02.15",
+     "id": "01.15",
      "name": "Matti Vandemaele",
      "party": "Ecolo-Groen",
      "role": null,
@@ -347,7 +309,7 @@
     },
     {
      "type": "speech",
-     "id": "02.16",
+     "id": "01.16",
      "name": "Sarah Schlitz",
      "party": "Ecolo-Groen",
      "role": null,
@@ -359,7 +321,7 @@
     },
     {
      "type": "speech",
-     "id": "02.17",
+     "id": "01.17",
      "name": "François De Smet",
      "party": "DéFI",
      "role": null,
@@ -373,7 +335,7 @@
     },
     {
      "type": "speech",
-     "id": "02.18",
+     "id": "01.18",
      "name": "Jean-Marie Dedecker",
      "party": "Onafhankelijk",
      "role": null,
@@ -387,7 +349,7 @@
     },
     {
      "type": "speech",
-     "id": "02.19",
+     "id": "01.19",
      "name": "Alexia Bertrand",
      "party": "Anders.",
      "role": null,
@@ -400,7 +362,7 @@
     },
     {
      "type": "speech",
-     "id": "02.20",
+     "id": "01.20",
      "name": "Kjell Vander Elst",
      "party": "Anders.",
      "role": null,
@@ -425,7 +387,7 @@
    ]
   },
   {
-   "number": "03",
+   "number": "02",
    "section": {
     "nl": "Mondelinge vragen",
     "fr": "Questions orales"
@@ -449,7 +411,7 @@
    "events": [
     {
      "type": "speech",
-     "id": "03.01",
+     "id": "02.01",
      "name": "Anne Pirson",
      "party": "Les Engagés",
      "role": null,
@@ -465,7 +427,7 @@
     },
     {
      "type": "speech",
-     "id": "03.02",
+     "id": "02.02",
      "name": "Anja Vanrobaeys",
      "party": "Vooruit",
      "role": null,
@@ -479,7 +441,7 @@
     },
     {
      "type": "speech",
-     "id": "03.03",
+     "id": "02.03",
      "name": "Vincent Van Quickenborne",
      "party": "Anders.",
      "role": null,
@@ -494,7 +456,7 @@
     },
     {
      "type": "speech",
-     "id": "03.04",
+     "id": "02.04",
      "name": "David Clarinval",
      "party": null,
      "role": "government",
@@ -515,7 +477,7 @@
     },
     {
      "type": "speech",
-     "id": "03.05",
+     "id": "02.05",
      "name": "Anne Pirson",
      "party": "Les Engagés",
      "role": null,
@@ -528,7 +490,7 @@
     },
     {
      "type": "speech",
-     "id": "03.06",
+     "id": "02.06",
      "name": "Anja Vanrobaeys",
      "party": "Vooruit",
      "role": null,
@@ -541,7 +503,7 @@
     },
     {
      "type": "speech",
-     "id": "03.07",
+     "id": "02.07",
      "name": "Vincent Van Quickenborne",
      "party": "Anders.",
      "role": null,
@@ -570,7 +532,7 @@
    ]
   },
   {
-   "number": "04",
+   "number": "03",
    "section": {
     "nl": "Mondelinge vragen",
     "fr": "Questions orales"
@@ -590,7 +552,7 @@
    "events": [
     {
      "type": "speech",
-     "id": "04.01",
+     "id": "03.01",
      "name": "Michel De Maegd",
      "party": "Les Engagés",
      "role": null,
@@ -604,7 +566,7 @@
     },
     {
      "type": "speech",
-     "id": "04.02",
+     "id": "03.02",
      "name": "Christophe Lacroix",
      "party": "PS",
      "role": null,
@@ -617,7 +579,7 @@
     },
     {
      "type": "speech",
-     "id": "04.03",
+     "id": "03.03",
      "name": "Maxime Prévot",
      "party": null,
      "role": "government",
@@ -637,7 +599,7 @@
     },
     {
      "type": "speech",
-     "id": "04.04",
+     "id": "03.04",
      "name": "Michel De Maegd",
      "party": "Les Engagés",
      "role": null,
@@ -649,7 +611,7 @@
     },
     {
      "type": "speech",
-     "id": "04.05",
+     "id": "03.05",
      "name": "Christophe Lacroix",
      "party": "PS",
      "role": null,
@@ -673,7 +635,7 @@
    ]
   },
   {
-   "number": "05",
+   "number": "04",
    "section": {
     "nl": "Mondelinge vragen",
     "fr": "Questions orales"
@@ -700,7 +662,7 @@
    "events": [
     {
      "type": "speech",
-     "id": "05.01",
+     "id": "04.01",
      "name": "Anja Vanrobaeys",
      "party": "Vooruit",
      "role": null,
@@ -714,7 +676,7 @@
     },
     {
      "type": "speech",
-     "id": "05.02",
+     "id": "04.02",
      "name": "Ellen Samyn",
      "party": "VB",
      "role": null,
@@ -728,7 +690,7 @@
     },
     {
      "type": "speech",
-     "id": "05.03",
+     "id": "04.03",
      "name": "Robin Tonniau",
      "party": "PVDA-PTB",
      "role": null,
@@ -743,7 +705,7 @@
     },
     {
      "type": "speech",
-     "id": "05.04",
+     "id": "04.04",
      "name": "Nahima Lanjri",
      "party": "cd&v",
      "role": null,
@@ -758,7 +720,7 @@
     },
     {
      "type": "speech",
-     "id": "05.05",
+     "id": "04.05",
      "name": "Jan Jambon",
      "party": null,
      "role": "government",
@@ -774,7 +736,7 @@
     },
     {
      "type": "speech",
-     "id": "05.06",
+     "id": "04.06",
      "name": "Anja Vanrobaeys",
      "party": "Vooruit",
      "role": null,
@@ -787,7 +749,7 @@
     },
     {
      "type": "speech",
-     "id": "05.07",
+     "id": "04.07",
      "name": "Ellen Samyn",
      "party": "VB",
      "role": null,
@@ -800,7 +762,7 @@
     },
     {
      "type": "speech",
-     "id": "05.08",
+     "id": "04.08",
      "name": "Robin Tonniau",
      "party": "PVDA-PTB",
      "role": null,
@@ -812,7 +774,7 @@
     },
     {
      "type": "speech",
-     "id": "05.09",
+     "id": "04.09",
      "name": "Nahima Lanjri",
      "party": "cd&v",
      "role": null,
@@ -823,7 +785,7 @@
     },
     {
      "type": "speech",
-     "id": "05.10",
+     "id": "04.10",
      "name": "Jan Jambon",
      "party": null,
      "role": "government",
@@ -834,7 +796,7 @@
     },
     {
      "type": "speech",
-     "id": "05.11",
+     "id": "04.11",
      "name": "Nahima Lanjri",
      "party": "cd&v",
      "role": null,
@@ -845,7 +807,7 @@
     },
     {
      "type": "speech",
-     "id": "05.12",
+     "id": "04.12",
      "name": "Jan Jambon",
      "party": null,
      "role": "government",
@@ -856,7 +818,7 @@
     },
     {
      "type": "speech",
-     "id": "05.13",
+     "id": "04.13",
      "name": "Nahima Lanjri",
      "party": "cd&v",
      "role": null,
@@ -867,7 +829,7 @@
     },
     {
      "type": "speech",
-     "id": "05.14",
+     "id": "04.14",
      "name": "Jan Jambon",
      "party": null,
      "role": "government",
@@ -878,7 +840,7 @@
     },
     {
      "type": "speech",
-     "id": "05.15",
+     "id": "04.15",
      "name": "Nahima Lanjri",
      "party": "cd&v",
      "role": null,
@@ -905,7 +867,7 @@
    ]
   },
   {
-   "number": "06",
+   "number": "05",
    "section": {
     "nl": "Mondelinge vragen",
     "fr": "Questions orales"
@@ -922,7 +884,7 @@
    "events": [
     {
      "type": "speech",
-     "id": "06.01",
+     "id": "05.01",
      "name": "Christophe Lacroix",
      "party": "PS",
      "role": null,
@@ -937,7 +899,7 @@
     },
     {
      "type": "speech",
-     "id": "06.02",
+     "id": "05.02",
      "name": "Theo Francken",
      "party": null,
      "role": "government",
@@ -953,7 +915,7 @@
     },
     {
      "type": "speech",
-     "id": "06.03",
+     "id": "05.03",
      "name": "Christophe Lacroix",
      "party": "PS",
      "role": null,
@@ -978,7 +940,7 @@
    ]
   },
   {
-   "number": "07",
+   "number": "06",
    "section": {
     "nl": "Mondelinge vragen",
     "fr": "Questions orales"
@@ -995,7 +957,7 @@
    "events": [
     {
      "type": "speech",
-     "id": "07.01",
+     "id": "06.01",
      "name": "Niels Tas",
      "party": "Vooruit",
      "role": null,
@@ -1009,7 +971,7 @@
     },
     {
      "type": "speech",
-     "id": "07.02",
+     "id": "06.02",
      "name": "Jean-Luc Crucke",
      "party": null,
      "role": "government",
@@ -1022,7 +984,7 @@
     },
     {
      "type": "speech",
-     "id": "07.03",
+     "id": "06.03",
      "name": "Niels Tas",
      "party": "Vooruit",
      "role": null,
@@ -1045,7 +1007,7 @@
    ]
   },
   {
-   "number": "08",
+   "number": "07",
    "section": {
     "nl": "Mondelinge vragen",
     "fr": "Questions orales"
@@ -1062,7 +1024,7 @@
    "events": [
     {
      "type": "speech",
-     "id": "08.01",
+     "id": "07.01",
      "name": "Christophe Bombled",
      "party": "MR",
      "role": null,
@@ -1078,7 +1040,7 @@
     },
     {
      "type": "speech",
-     "id": "08.02",
+     "id": "07.02",
      "name": "Eléonore Simonet",
      "party": null,
      "role": "government",
@@ -1094,7 +1056,7 @@
     },
     {
      "type": "speech",
-     "id": "08.03",
+     "id": "07.03",
      "name": "Christophe Bombled",
      "party": "MR",
      "role": null,
@@ -1123,10 +1085,10 @@
    ]
   },
   {
-   "number": "09",
+   "number": "08",
    "section": {
-    "nl": "Ontwerpen en voorstellen",
-    "fr": "Projets et propositions"
+    "nl": "Voorstellen",
+    "fr": "Propositions"
    },
    "title": {
     "nl": "Voorstel van resolutie om de federale regering op te roepen om op korte termijn een protocolakkoord met de kernexploitant af te sluiten over de overname van de nucleaire activiteiten door de Staat (1971/1-3)",
@@ -1189,7 +1151,7 @@
     {
      "type": "procedure",
      "lang": "nl",
-     "text": "De voorzitter : Collega’s, u weet dat over voorstellen van resolutie regels zijn afgesproken, namelijk dat daarvoor een spreektijd van vijf minuten per fractie wordt toegekend."
+     "text": "Collega’s, u weet dat over voorstellen van resolutie regels zijn afgesproken, namelijk dat daarvoor een spreektijd van vijf minuten per fractie wordt toegekend."
     },
     {
      "type": "procedure",
@@ -1198,7 +1160,7 @@
     },
     {
      "type": "speech",
-     "id": "09.01",
+     "id": "08.01",
      "name": "Bert Wollants",
      "party": "N-VA",
      "role": null,
@@ -1223,7 +1185,7 @@
     },
     {
      "type": "speech",
-     "id": "09.02",
+     "id": "08.02",
      "name": "Kurt Ravyts",
      "party": "VB",
      "role": null,
@@ -1250,7 +1212,7 @@
     },
     {
      "type": "speech",
-     "id": "09.03",
+     "id": "08.03",
      "name": "Christophe Bombled",
      "party": "MR",
      "role": null,
@@ -1271,7 +1233,7 @@
     },
     {
      "type": "speech",
-     "id": "09.04",
+     "id": "08.04",
      "name": "Éric Thiébaut",
      "party": "PS",
      "role": null,
@@ -1289,7 +1251,7 @@
     },
     {
      "type": "speech",
-     "id": "09.05",
+     "id": "08.05",
      "name": "Roberto D'Amico",
      "party": "PVDA-PTB",
      "role": null,
@@ -1309,7 +1271,7 @@
     },
     {
      "type": "speech",
-     "id": "09.06",
+     "id": "08.06",
      "name": "Marc Lejeune",
      "party": "Les Engagés",
      "role": null,
@@ -1329,7 +1291,7 @@
     },
     {
      "type": "speech",
-     "id": "09.07",
+     "id": "08.07",
      "name": "Phaedra Van Keymolen",
      "party": "cd&v",
      "role": null,
@@ -1346,7 +1308,7 @@
     },
     {
      "type": "speech",
-     "id": "09.08",
+     "id": "08.08",
      "name": "Jeroen Van Lysebettens",
      "party": "Ecolo-Groen",
      "role": null,
@@ -1365,7 +1327,7 @@
     },
     {
      "type": "speech",
-     "id": "09.09",
+     "id": "08.09",
      "name": "Sarah Schlitz",
      "party": "Ecolo-Groen",
      "role": null,
@@ -1385,7 +1347,7 @@
     },
     {
      "type": "speech",
-     "id": "09.10",
+     "id": "08.10",
      "name": "Claire Hugon Lecharlier",
      "party": "Ecolo-Groen",
      "role": null,
@@ -1427,7 +1389,7 @@
     },
     {
      "type": "speech",
-     "id": "09.11",
+     "id": "08.11",
      "name": "Claire Hugon Lecharlier",
      "party": "Ecolo-Groen",
      "role": null,
@@ -1453,7 +1415,7 @@
     },
     {
      "type": "speech",
-     "id": "09.12",
+     "id": "08.12",
      "name": "Steven Coenegrachts",
      "party": "Anders.",
      "role": null,
@@ -1484,7 +1446,7 @@
     },
     {
      "type": "speech",
-     "id": "09.13",
+     "id": "08.13",
      "name": "François De Smet",
      "party": "DéFI",
      "role": null,
@@ -1502,7 +1464,8 @@
       "La résolution parle d'un prix conforme au marché et de garanties suffisantes, mais ce ne sont que des mots. Qui en jugera? Pas nous, puisqu'on nous demande de donner notre feu vert avant d'avoir vu le texte. On invoque la théorie des affaires courantes, qui existe précisément pour garantir le contrôle parlementaire, et l'on nous demande d'y renoncer.",
       "Je le dis sans malice, vraiment: depuis des mois, cette majorité promettait qu'il suffirait d'appuyer sur un bouton pour relancer le nucléaire. La réalité industrielle l'a rattrapée. Aujourd'hui, la réalité institutionnelle la rattrape également. Elle n'a plus de gouvernement de plein exercice et nous demande un chèque en blanc.",
       "Il y avait une autre voie, précisément celle du balisage dont parle la professeure Romainville. Le gouvernement aurait pu présenter les paramètres essentiels du protocole à la commission de l'Énergie, même à huis clos, avant toute signature. La résolution aurait pu fixer elle-même un prix plafond, une répartition des passifs et des garanties minimales. Le gouvernement aurait pu s'engager à faire voter l'accord définitif par cette Assemblée. Rien de tout cela n'a été fait.",
-      "DéFI ne votera donc pas en faveur de cette résolution, parce que, même si nous ne voulons pas que la Belgique perde un atout stratégique pour son avenir énergétique, il m'est impossible de voter pour un texte qui demande au Parlement de se dessaisir de son rôle au moment où il est le plus nécessaire. Je vous remercie."
+      "DéFI ne votera donc pas en faveur de cette résolution, parce que, même si nous ne voulons pas que la Belgique perde un atout stratégique pour son avenir énergétique, il m'est impossible de voter pour un texte qui demande au Parlement de se dessaisir de son rôle au moment où il est le plus nécessaire.",
+      "Je vous remercie."
      ]
     },
     {
@@ -1548,10 +1511,10 @@
    ]
   },
   {
-   "number": "10",
+   "number": "09",
    "section": {
-    "nl": "Ontwerpen en voorstellen",
-    "fr": "Projets et propositions"
+    "nl": "Voorstellen",
+    "fr": "Propositions"
    },
    "title": {
     "nl": "Wetsvoorstel houdende de oprichting van een financieel parket, als sectie financiële criminaliteit binnen het federaal parket, en tot versterking van de strafrechtketen inzake de bestrijding van de financiële criminaliteit door de invoering van gespecialiseerde onderzoeksrechters en de oprichting van financiële kamers (1536/1-12)",
@@ -1603,7 +1566,7 @@
     },
     {
      "type": "speech",
-     "id": "10.01",
+     "id": "09.01",
      "name": "Sophie De Wit",
      "party": "N-VA",
      "role": null,
@@ -1619,7 +1582,7 @@
     },
     {
      "type": "speech",
-     "id": "10.02",
+     "id": "09.02",
      "name": "Marijke Dillen",
      "party": "VB",
      "role": null,
@@ -1642,7 +1605,7 @@
     },
     {
      "type": "speech",
-     "id": "10.03",
+     "id": "09.03",
      "name": "Pierre Jadoul",
      "party": "MR",
      "role": null,
@@ -1660,7 +1623,7 @@
     },
     {
      "type": "speech",
-     "id": "10.04",
+     "id": "09.04",
      "name": "Julien Ribaudo",
      "party": "PVDA-PTB",
      "role": null,
@@ -1679,7 +1642,7 @@
     },
     {
      "type": "speech",
-     "id": "10.05",
+     "id": "09.05",
      "name": "Ismaël Nuino",
      "party": "Les Engagés",
      "role": null,
@@ -1720,7 +1683,7 @@
     },
     {
      "type": "speech",
-     "id": "10.06",
+     "id": "09.06",
      "name": "Oskar Seuntjens",
      "party": "Vooruit",
      "role": null,
@@ -1743,7 +1706,7 @@
     },
     {
      "type": "speech",
-     "id": "10.07",
+     "id": "09.07",
      "name": "Steven Matheï",
      "party": "cd&v",
      "role": null,
@@ -1764,7 +1727,7 @@
     },
     {
      "type": "speech",
-     "id": "10.08",
+     "id": "09.08",
      "name": "Stefaan Van Hecke",
      "party": "Ecolo-Groen",
      "role": null,
@@ -1791,7 +1754,7 @@
     },
     {
      "type": "speech",
-     "id": "10.09",
+     "id": "09.09",
      "name": "Katja Gabriëls",
      "party": "Anders.",
      "role": null,
@@ -1815,7 +1778,7 @@
     },
     {
      "type": "speech",
-     "id": "10.10",
+     "id": "09.10",
      "name": "François De Smet",
      "party": "DéFI",
      "role": null,
@@ -1850,7 +1813,7 @@
     },
     {
      "type": "speech",
-     "id": "10.11",
+     "id": "09.11",
      "name": "Claire Hugon Lecharlier",
      "party": "Ecolo-Groen",
      "role": null,
@@ -2087,7 +2050,7 @@
    ]
   },
   {
-   "number": "11",
+   "number": "10",
    "section": {
     "nl": "Mededelingen",
     "fr": "Communications"
@@ -2130,7 +2093,7 @@
     {
      "type": "procedure",
      "lang": "fr",
-     "text": "Elle prêtera serment entre les mains du Président de la Chambre le 6 janvier 2027."
+     "text": "Elle prêtera serment entre les mains du président de la Chambre le 6 janvier 2027."
     },
     {
      "type": "procedure",
@@ -2185,7 +2148,7 @@
    ]
   },
   {
-   "number": "12",
+   "number": "11",
    "section": {
     "nl": "Mededelingen",
     "fr": "Communications"
@@ -2243,7 +2206,7 @@
     {
      "type": "procedure",
      "lang": "nl",
-     "text": "Overeenkomstig art. 24, § 7, vierde lid, van hogervermelde wet dient de Kamer bij het openvallen van een mandaat van plaatsvervangend lid, onverwijld over te gaan tot de benoeming van een nieuw plaatsvervangend lid."
+     "text": "Overeenkomstig artikel 24, § 7, vierde lid, van hogervermelde wet dient de Kamer bij het openvallen van een mandaat van plaatsvervangend lid, onverwijld over te gaan tot de benoeming van een nieuw plaatsvervangend lid."
     },
     {
      "type": "procedure",
@@ -2293,7 +2256,7 @@
    ]
   },
   {
-   "number": "13",
+   "number": "12",
    "section": {
     "nl": "Mededelingen",
     "fr": "Communications"
@@ -2351,7 +2314,7 @@
    ]
   },
   {
-   "number": "14",
+   "number": "13",
    "section": {
     "nl": "Mededelingen",
     "fr": "Communications"
@@ -2369,7 +2332,7 @@
     {
      "type": "procedure",
      "lang": "nl",
-     "text": "Als u mij toestaat, ga ik mij zeer kort – wees gerust – tot u richten."
+     "text": "Als u mij toestaat, zal ik mij zeer kort – wees gerust – tot u richten."
     },
     {
      "type": "procedure",
@@ -2394,7 +2357,7 @@
     {
      "type": "procedure",
      "lang": "nl",
-     "text": "We maken allemaal deel uit van verschillende fracties, elk met eigen standpunten en een eigen visie op mens en samenleving. We hebben in dit huis de gewoonte om die meningsverschillen op een vredevolle manier te beslechten. Dat gebeurde soms tumultueus, maar ik denk dat het doorgaans binnen de grenzen van het correcte handelen is gebleven. Wanneer ik faalde om de orde te bewaren, wens ik mij bij u te verontschuldigen."
+     "text": "We maken allemaal deel uit van verschillende fracties, elk met eigen standpunten en een eigen visie op mens en samenleving. We hebben in dit Huis de gewoonte om die meningsverschillen op een vredevolle manier te beslechten. Dat gebeurde soms tumultueus, maar ik denk dat het doorgaans binnen de grenzen van het correcte handelen is gebleven. Wanneer ik faalde om de orde te bewaren, wens ik mij bij u te verontschuldigen."
     },
     {
      "type": "procedure",
@@ -2520,7 +2483,7 @@
    ]
   },
   {
-   "number": "15",
+   "number": "14",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3210,7 +3173,7 @@
    ]
   },
   {
-   "number": "16",
+   "number": "15",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3273,7 +3236,7 @@
    ]
   },
   {
-   "number": "17",
+   "number": "16",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3346,7 +3309,7 @@
    ]
   },
   {
-   "number": "18",
+   "number": "17",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3429,7 +3392,7 @@
    ]
   },
   {
-   "number": "19",
+   "number": "18",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3492,7 +3455,7 @@
    ]
   },
   {
-   "number": "20",
+   "number": "19",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3565,7 +3528,7 @@
    ]
   },
   {
-   "number": "21",
+   "number": "20",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3624,11 +3587,21 @@
       "nl": "Bijgevolg neemt de Kamer het wetsontwerp aan. Het zal aan de Koning ter bekrachtiging worden voorgelegd.",
       "fr": "En conséquence, la Chambre adopte le projet de loi. Il sera soumis à la sanction royale."
      }
+    },
+    {
+     "type": "procedure",
+     "lang": "nl",
+     "text": "Reden van onthouding? (Nee)"
+    },
+    {
+     "type": "procedure",
+     "lang": "fr",
+     "text": "Raison d'abstention? (Non)"
     }
    ]
   },
   {
-   "number": "22",
+   "number": "21",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3697,7 +3670,7 @@
    ]
   },
   {
-   "number": "23",
+   "number": "22",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3760,7 +3733,7 @@
    ]
   },
   {
-   "number": "24",
+   "number": "23",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3833,7 +3806,7 @@
    ]
   },
   {
-   "number": "25",
+   "number": "24",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3896,7 +3869,7 @@
    ]
   },
   {
-   "number": "26",
+   "number": "25",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -3959,7 +3932,7 @@
    ]
   },
   {
-   "number": "27",
+   "number": "26",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -4022,7 +3995,7 @@
    ]
   },
   {
-   "number": "28",
+   "number": "27",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -4095,14 +4068,14 @@
    ]
   },
   {
-   "number": "29",
+   "number": "28",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
    },
    "title": {
     "nl": "Aangehouden amendementen en artikel van het wetsvoorstel tot wijziging van de programmawet van 18 juli 2025 tot verlenging van de overgangsperiode voor mantelzorgers (1943/1-5)",
-    "fr": "Amendements et article réservé de la roposition de loi modifiant la loi-programme du 18 juillet 2025 en vue de prolonger la période transitoire pour les aidants proches (1943/1-5)"
+    "fr": "Amendements et article réservés de la proposition de loi modifiant la loi-programme du 18 juillet 2025 en vue de prolonger la période transitoire pour les aidants proches (1943/1-5)"
    },
    "subtitles": {
     "nl": [],
@@ -4244,12 +4217,12 @@
     {
      "type": "procedure",
      "lang": "nl",
-     "text": "Stemming over amendement nr. 16 van Sophie Merckx cs tot invoeging van een artikel 3(n). (1943/5)"
+     "text": "Stemming over amendement nr. 16 van Sofie Merckx cs tot invoeging van een artikel 3(n). (1943/5)"
     },
     {
      "type": "procedure",
      "lang": "fr",
-     "text": "Vote sur l'amendement n°16 de Sophie Merckx cs tendant à insérer un article 3(n). (1943/5)"
+     "text": "Vote sur l'amendement n°16 de Sofie Merckx cs tendant à insérer un article 3(n). (1943/5)"
     },
     {
      "type": "procedure",
@@ -4274,7 +4247,7 @@
     {
      "type": "vote",
      "number": 31,
-     "subject": "Stemming over amendement nr. 16 van Sophie Merckx cs tot invoeging van een artikel 3(n). (1943/5)",
+     "subject": "Stemming over amendement nr. 16 van Sofie Merckx cs tot invoeging van een artikel 3(n). (1943/5)",
      "yes": 59,
      "no": 83,
      "abstain": 2,
@@ -4648,7 +4621,7 @@
    ]
   },
   {
-   "number": "30",
+   "number": "29",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -4711,7 +4684,7 @@
    ]
   },
   {
-   "number": "31",
+   "number": "30",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -4784,7 +4757,7 @@
    ]
   },
   {
-   "number": "32",
+   "number": "31",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -4847,7 +4820,7 @@
    ]
   },
   {
-   "number": "33",
+   "number": "32",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -4910,7 +4883,7 @@
    ]
   },
   {
-   "number": "34",
+   "number": "33",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -4973,7 +4946,7 @@
    ]
   },
   {
-   "number": "35",
+   "number": "34",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -5046,7 +5019,7 @@
    ]
   },
   {
-   "number": "36",
+   "number": "35",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -5129,7 +5102,7 @@
    ]
   },
   {
-   "number": "37",
+   "number": "36",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -5202,7 +5175,7 @@
    ]
   },
   {
-   "number": "38",
+   "number": "37",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -5308,7 +5281,7 @@
     {
      "type": "procedure",
      "lang": null,
-     "text": "(De heer Jean-Marie Dedecker en mevrouw Charlotte Deborsu hebben gestemd zoals hun fractie.)"
+     "text": "(De heer Jean-Marie Dedecker en mevrouw Charlotte Deborsu hebben gestemd zoals hun fracties.)"
     },
     {
      "type": "procedure",
@@ -6612,7 +6585,7 @@
     {
      "type": "procedure",
      "lang": null,
-     "text": "(De heren Axel Ronse, Denis Ducarme en Mathieu Michel hebben gestemd zoals hun fractie.)"
+     "text": "(De heren Axel Ronse, Denis Ducarme en Mathieu Michel hebben gestemd zoals hun fracties.)"
     },
     {
      "type": "procedure",
@@ -7341,7 +7314,7 @@
    ]
   },
   {
-   "number": "39",
+   "number": "38",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -7370,7 +7343,7 @@
     },
     {
      "type": "speech",
-     "id": "39.01",
+     "id": "38.01",
      "name": "Peter Mertens",
      "party": "PVDA-PTB",
      "role": null,
@@ -7433,7 +7406,7 @@
    ]
   },
   {
-   "number": "40",
+   "number": "39",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -7516,7 +7489,7 @@
    ]
   },
   {
-   "number": "41",
+   "number": "40",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -7589,7 +7562,7 @@
    ]
   },
   {
-   "number": "42",
+   "number": "41",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -7662,7 +7635,7 @@
    ]
   },
   {
-   "number": "43",
+   "number": "42",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -7735,7 +7708,7 @@
    ]
   },
   {
-   "number": "44",
+   "number": "43",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -7808,7 +7781,7 @@
    ]
   },
   {
-   "number": "45",
+   "number": "44",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -7871,7 +7844,7 @@
    ]
   },
   {
-   "number": "46",
+   "number": "45",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -7944,7 +7917,7 @@
    ]
   },
   {
-   "number": "47",
+   "number": "46",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -8060,7 +8033,7 @@
    ]
   },
   {
-   "number": "48",
+   "number": "47",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -8133,7 +8106,7 @@
    ]
   },
   {
-   "number": "49",
+   "number": "48",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -8206,7 +8179,7 @@
    ]
   },
   {
-   "number": "50",
+   "number": "49",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -8269,7 +8242,7 @@
    ]
   },
   {
-   "number": "51",
+   "number": "50",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -8819,7 +8792,7 @@
    ]
   },
   {
-   "number": "52",
+   "number": "51",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
@@ -8892,7 +8865,7 @@
    ]
   },
   {
-   "number": "53",
+   "number": "52",
    "section": {
     "nl": "Naamstemmingen",
     "fr": "Votes nominatifs"
